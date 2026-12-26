@@ -157,7 +157,8 @@ pwa:
     deny_paths:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
-paginate: 10
+# The post list lives in /blog/ (_layouts/blog.html) and shows every post on one page.
+# paginate: 10
 
 # The base URL of your site
 baseurl: ""

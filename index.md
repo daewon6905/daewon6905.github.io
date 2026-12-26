@@ -1,9 +1,6 @@
 ---
-# custom layout without the page title heading (see _layouts/about.html)
-layout: about
-icon: fas fa-info-circle
-order: 4
-title: About
+# Main page (/): profile. Rendered by _layouts/home.html
+layout: home
 ---
 
 <div class="profile-intro">

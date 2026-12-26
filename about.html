@@ -1,0 +1,18 @@
+---
+# The profile moved to the main page; keep old /about/ links working.
+layout: null
+permalink: /about/
+sitemap: false
+---
+<!doctype html>
+<html lang="ko-KR">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ site.title }}</title>
+    <link rel="canonical" href="{{ '/' | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
+  </head>
+  <body>
+    <a href="{{ '/' | relative_url }}">소개 페이지로 이동</a>
+  </body>
+</html>
