@@ -1,5 +1,6 @@
 ---
-# Post list for /blog/. Based on the theme's `home` layout, without pagination.
+# Post list for the tabs /blog/ (all posts) and /jpa/ (one category, see `post_category`).
+# Based on the theme's `home` layout, without pagination.
 layout: default
 ---
 
@@ -8,6 +9,10 @@ layout: default
 {% assign pinned = site.posts | where: 'pin', 'true' %}
 {% assign normal = site.posts | where_exp: 'item', 'item.pin != true and item.hidden != true' %}
 {% assign posts = pinned | concat: normal %}
+
+{% if page.post_category %}
+  {% assign posts = posts | where_exp: 'item', 'item.categories contains page.post_category' %}
+{% endif %}
 
 <div id="post-list" class="flex-grow-1 px-xl-1">
   {% for post in posts %}
@@ -64,5 +69,7 @@ layout: default
         </div>
       </a>
     </article>
+  {% else %}
+    <p class="text-muted text-center mt-5">아직 작성된 글이 없습니다.</p>
   {% endfor %}
 </div>
