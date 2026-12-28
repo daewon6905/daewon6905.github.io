@@ -1,0 +1,15 @@
+<!-- Overrides the theme's empty hook: tabs with `sub_tab: true` are shown nested under the tab above them. -->
+<style>
+  {% for tab in site.tabs %}
+    {% if tab.sub_tab %}
+      #sidebar ul li.nav-item a.nav-link[href="{{ tab.url | relative_url }}"] {
+        margin-left: 1.75rem;
+        padding-top: 0.4rem;
+        padding-bottom: 0.4rem;
+      }
+      #sidebar ul li.nav-item a.nav-link[href="{{ tab.url | relative_url }}"] i {
+        margin-right: 0.75rem;
+      }
+    {% endif %}
+  {% endfor %}
+</style>
